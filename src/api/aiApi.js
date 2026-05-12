@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const API = axios.create({
-  baseURL: 'http://localhost:8080/api/v1/ai',
+  baseURL: 'https://ai-db-assistant-backend-new.onrender.com/api/v1/ai',
 })
 
 export const askAiQuery = async (question) => {
